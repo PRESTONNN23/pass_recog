@@ -1,0 +1,6 @@
+torch>=2.1
+transformers>=4.39
+accelerate
+pillow
+gradio
+huggingface_hub

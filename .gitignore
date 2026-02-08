@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+.env
+.vscode/
+*.log
+~/.cache/huggingface/
