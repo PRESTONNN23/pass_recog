@@ -1,8 +1,8 @@
 __pycache__/
 *.pyc
-*.pkl
-*.pt
-.env
-.vscode/
-*.log
-~/.cache/huggingface/
+.cache/
+.huggingface/
+hf_cache/
+venv/
+.env/
+.DS_Store
